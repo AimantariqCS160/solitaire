@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Klondike Solitaire — Modular Architecture</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="board">
+        <div class="topbar">
+            <div class="piles">
+                <div id="stock-wrap">
+                    <div id="stock-slot" class="slot"></div>
+                </div>
+                <div id="waste-wrap">
+                    <div id="waste-slot"></div>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="newBtn">New</button>
+                <button id="undoBtn">Undo</button>
+                <span id="moves">Moves: 0</span>
+                <span id="timer">Time: 00:00</span>
+            </div>
+            <div class="foundations" id="foundations">
+                <div class="foundation" data-suit="♠"></div>
+                <div class="foundation" data-suit="♥"></div>
+                <div class="foundation" data-suit="♦"></div>
+                <div class="foundation" data-suit="♣"></div>
+            </div>
+        </div>
+
+        <div id="tableau"></div>
+    </div>
+
+    <!-- Win overlay -->
+    <div id="win-root" class="win-overlay" style="display:none;"></div>
+
+    <!-- Load modules -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>
